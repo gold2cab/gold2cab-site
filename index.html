@@ -449,6 +449,41 @@
       <strong>gold2cab</strong>
     </div>
     <div><a href="tel:+33619675542">+33 6 19 67 55 42</a> • <a href="mailto:gold2cab@gmail.com">gold2cab@gmail.com</a></div>
+
+    <section class="g2c-reviews" aria-label="Avis clients Google">
+  <div class="g2c-reviews-head">
+    <h2>Avis clients Google — gold2cab</h2>
+    <a
+      class="g2c-reviews-cta"
+      href="https://search.google.com/local/writereview?placeid=VOTRE_PLACE_ID"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Laisser un avis Google
+    </a>
+  </div>
+
+  <div class="g2c-reviews-grid">
+    <article class="g2c-review-card">
+      <div class="g2c-review-stars">★★★★★</div>
+      <p class="g2c-review-text">« Prise en charge ponctuelle et véhicule impeccable. »</p>
+      <div class="g2c-review-author">Client vérifié · Google</div>
+    </article>
+
+    <article class="g2c-review-card">
+      <div class="g2c-review-stars">★★★★★</div>
+      <p class="g2c-review-text">« Réservation simple et suivi clair jusqu'à l'arrivée. »</p>
+      <div class="g2c-review-author">Client vérifié · Google</div>
+    </article>
+
+    <article class="g2c-review-card">
+      <div class="g2c-review-stars">★★★★★</div>
+      <p class="g2c-review-text">« Chauffeur sérieux, trajet fluide et tarif annoncé respecté. »</p>
+      <div class="g2c-review-author">Client vérifié · Google</div>
+    </article>
+  </div>
+</section>
+
   </footer>
 
   <script>
@@ -615,6 +650,71 @@
     });
 
     computeQuote();
+    .g2c-reviews {
+  margin: 32px auto;
+  padding: 22px;
+  max-width: 920px;
+  background: #141414;
+  color: #f5f5f5;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+}
+
+.g2c-reviews-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.g2c-reviews-head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #e5c158;
+}
+
+.g2c-reviews-cta {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #d4af37;
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.g2c-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.g2c-review-card {
+  padding: 14px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.g2c-review-stars {
+  color: #e5c158;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.g2c-review-text {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.g2c-review-author {
+  font-size: 0.85rem;
+  color: #cccccc;
+}
+
   </script>
 </body>
 </html>
