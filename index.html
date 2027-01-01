@@ -5,6 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>gold2cab — Taxi Moto de Luxe (Honda Goldwing 1800)</title>
   <style>
+    #sumup-confirmation {
+  margin-top: 16px;
+  padding: 18px 20px;
+  background: #141414;
+  color: #f5f5f5;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  font-family: inherit;
+}
+
+#sumup-confirmation p {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+#sumup-confirmation strong {
+  color: #e5c158;
+}
+
+#sumup-pay-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  background: #d4af37;
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+#sumup-pay-link:hover {
+  background: #e5c158;
+  transform: translateY(-1px);
+}
+
+#sumup-confirmation .sumup-note {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #cccccc;
+}
+
+
     :root {
       --bg: #0b0b0d;
       --surface: #141418;
@@ -376,6 +421,14 @@
           </label>
           <button class="btn" style="width:100%;" id="bookBtn">Valider &amp; enregistrer la réservation</button>
           <div class="status" id="statusMsg"></div>
+          <div id="sumup-confirmation" style="display:none; margin-top:20px;">
+  <p><strong>Réservation enregistrée :</strong> <span id="sumup-ref"></span></p>
+  <p><strong>Total estimé :</strong> <span id="sumup-total"></span> €</p>
+  <a id="sumup-pay-link" href="https://pay.sumup.com/VOTRE_LIEN" target="_blank" rel="noopener noreferrer">Payer avec SumUp</a>
+  <p class="sumup-note">Pensez à rappeler la référence <span id="sumup-ref-note"></span> si vous réglez à distance.</p>
+</div>
+
+          
         </div>
       </div>
     </section>
