@@ -11,7 +11,7 @@ Site vitrine de **Gold2cab Moto Taxi** — service de transport rapide et pratiq
 - **Service :** Réservation / mise en relation pour trajets en moto-taxi.
 - **Zones couvertes :** *(À compléter — ex. : centre-ville, gares, aéroports)*
 - **Horaires :** *(À compléter)*
-- **Contact :** *(À compléter — téléphone, WhatsApp, email)*
+- **Contact :test** *(À compléter — téléphone, WhatsApp, email)*
 
 ## Mise en ligne (GitHub Pages)
 1. Vérifiez que le fichier d’entrée se nomme bien `index.html` (sans espace).
