@@ -577,6 +577,22 @@
             body: JSON.stringify(payload)
           });
           statusEl.textContent = `Réservation ${ref} enregistrée (${total} €). Vous serez recontacté rapidement.`;
+          
+// Fonction pour afficher le bloc SumUp
+function afficherBlocSumUp(data) {
+  const box = document.getElementById("sumup-confirmation");
+  const refEl = document.getElementById("sumup-ref");
+  const totalEl = document.getElementById("sumup-total");
+
+  if (!box || !refEl || !totalEl) return;
+
+  refEl.textContent = data.ref || "À confirmer";
+  totalEl.textContent = data.total || "0";
+
+  box.style.display = "block";
+  box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
         } catch (err) {
           statusEl.textContent = `Erreur d'envoi. Appelez le +33 6 19 67 55 42 (réf. ${ref}).`;
         }
