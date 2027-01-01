@@ -8,8 +8,8 @@ Site vitrine de **Gold2cab Moto Taxi** — service de transport rapide et pratiq
 - `README.md` : documentation du projet.
 
 ## Présentation du service
-- **Service :** Réservation / mise en relation pour trajets en moto-taxi.
-- **Zones couvertes : centre-ville, gares, aéroports)**
+- **Service : Réservation / mise en relation pour trajets en moto-taxi.**
+- **Zones couvertes : centre-ville, gares, aéroports**
 - **Horaires : 24H/7J**
 - **Contact :Eric +33619675542, Whatsapp, gold2cab@gmail.com**
 
