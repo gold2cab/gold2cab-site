@@ -577,6 +577,7 @@
             body: JSON.stringify(payload)
           });
           statusEl.textContent = `Réservation ${ref} enregistrée (${total} €). Vous serez recontacté rapidement.`;
+          
           const linkEl = document.getElementById("sumup-pay-link");
 const refNoteEl = document.getElementById("sumup-ref-note");
 if (refNoteEl) refNoteEl.textContent = data.ref || "À confirmer";
