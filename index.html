@@ -37,7 +37,7 @@
   transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-#sumup-pay-link:hover {
+#-pay-link:hover {
   background: #e5c158;
   transform: translateY(-1px);
 }
@@ -665,6 +665,18 @@
       const detail = lines.map(([l, v]) => `- ${l} : ${v} €`).join("\n");
 
       const payload = { ref, name, phone, email, date, time, pickup, dropoff, flight, modeLabel, detail, total };
+envoyerVersAgenda({
+  ref: ref,
+  client: name,
+  date: date,
+  heure: time,
+  dureeMin: 60,
+  depart: pickup,
+  arrivee: dropoff,
+  vol: flight,
+  tel: phone,
+  tarif: total
+});
 
       if (SHEET_WEBAPP_URL && SHEET_WEBAPP_URL.startsWith("https://")) {
         statusEl.textContent = "Enregistrement en cours...";
